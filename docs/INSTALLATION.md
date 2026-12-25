@@ -2,7 +2,7 @@
 
 ## Chrome Web Store
 
-The recommended installation method is the official Chrome Web Store listing.
+The recommended installation method is the official Chrome Web Store listing. The link to version 1.0.1 will be added here once the listing is live.
 
 1. Open the TestFlow Recorder listing.
 2. Select **Add to Chrome**.
@@ -35,6 +35,8 @@ Manual installation is intended only for testing or controlled QA environments.
 ## Updating
 
 Chrome Web Store installations receive updates through Chrome's extension update mechanism.
+
+If you have an earlier 3.x build, remove it before installing 1.0.1. Keep only one TestFlow Recorder build active at a time.
 
 For manual installations, replace the unpacked package with the newer approved version.
 

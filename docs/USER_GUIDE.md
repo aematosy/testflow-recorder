@@ -1,5 +1,7 @@
 # TestFlow Recorder — User Guide
 
+> Applies to TestFlow Recorder **1.0.1**.
+
 This guide explains how to use TestFlow Recorder from installation through recording, inspection, assertions, execution, evidence generation, and framework handoff.
 
 ---
@@ -27,13 +29,15 @@ Typical actions include:
 
 - Start recording
 - Element Inspector
-- Open Runner
-- Load a previous recording
-- Download flow JSON
+- Open the Runner from the **Execution** tab
+- Export ZIP
+- Load JSON (a previous recording)
 - Open documentation
 - Configure evidence and privacy settings
 
 The interface can be displayed in English or Spanish.
+
+![Popup](images/popup.png)
 
 ---
 
@@ -92,7 +96,7 @@ Use the Element Inspector when you need to inspect an element without recording 
 
 The inspector highlights the element under the cursor and analyzes its DOM context.
 
-![SPY heading](images/spy-heading-locators.png)
+![Element Inspector](images/element-inspector.png)
 
 ### Primary locator
 
@@ -129,15 +133,13 @@ TestFlow prefers stable, human-understandable locators.
 
 A simplified priority model is:
 
-1. Stable test attributes
-2. Stable IDs
-3. ARIA role + accessible name
-4. Labels and form semantics
-5. Name / placeholder
-6. Exact or normalized text
-7. Stable CSS relationships
-8. Stable XPath relationships
-9. Structural fallbacks
+1. Stable test attributes (`data-test`, `data-testid`, `data-qa`)
+2. Explicit role + accessible name
+3. Labels and form semantics
+4. Name / placeholder / stable IDs / stable links
+5. Exact or normalized text
+6. Contextual anchors (parent, sibling, table row, section)
+7. CSS / XPath structural fallbacks
 
 TestFlow tries to avoid positional selectors and dynamic indexes whenever possible.
 
@@ -213,7 +215,10 @@ It allows you to:
 - change waits;
 - delete steps;
 - reorder steps;
-- execute the full flow.
+- execute the full flow;
+- download the flow JSON.
+
+![Runner](images/runner.png)
 
 ### Reordering
 
@@ -274,10 +279,16 @@ Artifacts may include:
 - execution report;
 - diagnostic metadata.
 
+After a run, use **View HTML report** to open the report in a new tab, or **Download HTML report** to save it.
+
+![HTML report](images/html-report.png)
+
 Download naming follows:
 
 ```text
-testflow-report-YYMMDD-HHMMSS
+testflow-json-YYMMDD-HHMMSS.json     (flow)
+testflow-report-YYMMDD-HHMMSS.html   (report)
+testflow-report-YYMMDD-HHMMSS.zip    (evidence)
 ```
 
 ---

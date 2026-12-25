@@ -4,7 +4,7 @@
 
 Please include:
 
-- TestFlow Recorder version;
+- TestFlow Recorder version (current: 1.0.1; 3.x builds are no longer supported);
 - Chrome version;
 - operating system;
 - target page type;

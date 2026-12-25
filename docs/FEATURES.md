@@ -13,7 +13,8 @@ Supported categories include:
 - double click
 - right click
 - keyboard shortcuts with observable effect
-- hover with downstream intent
+- hover that reveals something the next action needs
+- scroll to element
 - assertions
 
 ## Element Inspector
@@ -27,7 +28,7 @@ Supported categories include:
 - add action
 - minimize/restore locator panel
 - iframe awareness
-- Shadow DOM awareness
+- open Shadow DOM awareness
 
 ## Locator engine
 
@@ -69,7 +70,7 @@ Context-sensitive assertion catalog based on target element.
 ## Evidence
 
 - screenshots
-- HTML execution report
+- HTML execution report (view in a new tab or download)
 - JSON flow
 - diagnostic metadata
 

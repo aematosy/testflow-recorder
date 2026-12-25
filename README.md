@@ -6,7 +6,11 @@
 
 It combines recording, Object Spy / Element Inspector, assertion design, locator analysis, evidence capture, flow reordering, isolated replay, and export-ready metadata for modern automation stacks.
 
+**Current version: 1.0.1** · Chrome Manifest V3 · English / Spanish
+
 **Developed by aematosy**
+
+![TestFlow Recorder popup](docs/images/popup.png)
 
 ---
 
@@ -44,11 +48,14 @@ Capture meaningful browser actions such as:
 - double click;
 - keyboard shortcuts with functional intent;
 - navigation;
-- hover when it contributes to a later action;
+- hover, only when it reveals something the next action needs;
+- scroll to an element when the next action needs it;
 - assertions;
 - supported DOM interactions.
 
 TestFlow avoids recording low-value noise such as simple whitespace presses or mouse movement without a functional result.
+
+![Recording a flow](docs/images/recorder.png)
 
 ### Element Inspector / Object Spy
 
@@ -65,7 +72,7 @@ The inspector can:
 - add an action;
 - minimize and restore the locator panel without closing SPY mode.
 
-![Element Inspector](docs/images/spy-heading-locators.png)
+![Element Inspector](docs/images/element-inspector.png)
 
 ### Robust locators
 
@@ -73,22 +80,19 @@ TestFlow evaluates multiple locator strategies and prioritizes maintainability.
 
 Typical strategies include:
 
-- stable IDs;
-- `data-testid` and similar test attributes;
-- semantic attributes;
-- ARIA roles;
-- accessible names;
-- labels;
-- placeholders;
+- `data-test`, `data-testid`, `data-qa` and similar test attributes;
+- ARIA roles and accessible names;
+- labels, names and placeholders;
+- stable IDs and stable links;
 - normalized text;
 - CSS selectors;
 - XPath fallbacks;
 - parent/child and sibling relationships;
 - iframe context;
-- Shadow DOM context;
+- open Shadow DOM context;
 - semantic container relationships.
 
-The recorder avoids relying on dynamic indexes whenever a more durable locator is available.
+An executable locator must match exactly one element, and that element must be the recorded target. Ambiguous candidates are shown as diagnostics only. Dynamic IDs, session links and positional selectors are avoided.
 
 ### Assertions
 
@@ -151,13 +155,29 @@ The runner supports:
 - step skipping;
 - progress visualization;
 - execution evidence;
+- runtime values per step (sensitive fields are requested again at run time);
+- manual locators and per-step timeouts;
 - downloadable execution artifacts.
+
+Replay uses an Incognito window, so **Allow in Incognito** must be enabled for the extension.
+
+![Runner](docs/images/runner.png)
 
 ### Evidence
 
 TestFlow can capture screenshots and diagnostic context during execution.
 
 Evidence is designed to focus on the application under test. TestFlow UI overlays are temporarily hidden before screenshots are taken.
+
+After a run, the HTML report opens in a new tab or can be downloaded. It shows the result, pass rate, step map, per-step duration, failure analysis, filters and screenshots.
+
+![HTML report](docs/images/html-report.png)
+
+| Artifact | File name |
+|---|---|
+| Flow JSON | `testflow-json-YYMMDD-HHMMSS.json` |
+| HTML report | `testflow-report-YYMMDD-HHMMSS.html` |
+| Evidence ZIP | `testflow-report-YYMMDD-HHMMSS.zip` |
 
 ### Privacy controls
 
@@ -168,6 +188,8 @@ Sensitive values can be masked using custom CSS selectors such as:
 ```
 
 This allows teams to mark application elements whose values should not appear in recorded evidence.
+
+Password values are redacted. All data stays on the user's device: no accounts, no analytics, no remote code. See the [Privacy Policy](https://aematosy.github.io/testflow-recorder-privacy/).
 
 ### Framework targets
 
@@ -199,15 +221,14 @@ The JSON flow acts as a portable intermediate representation that can be consume
 
 ## Downloads
 
-The official installation channel is the **Chrome Web Store**.
+The official installation channel is the **Chrome Web Store**. The link to the 1.0.1 listing will be added here once it is live.
 
 GitHub is used for:
 
 - documentation;
 - release notes;
 - product guides;
-- issue reporting;
-- public release artifacts when applicable.
+- issue reporting.
 
 This repository intentionally **does not publish the TestFlow Recorder source code**.
 
@@ -241,9 +262,9 @@ TestFlow Recorder is built around five principles:
 
 ## Project status
 
-Current public release line: **3.1.5**
+Current version: **1.0.1**
 
-Primary browser: **Google Chrome**
+Primary browser: **Google Chrome** (Manifest V3)
 
 Primary use case: **Web QA automation**
 

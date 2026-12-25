@@ -4,6 +4,10 @@
 
 No. This repository contains public documentation, guides, screenshots, and release information. The implementation source code is not published.
 
+## Which version should I use?
+
+Version 1.0.1. Numbering restarted at 1.0, so 1.0.1 is newer than the discontinued 3.x builds.
+
 ## What is the JSON used for?
 
 The JSON is the portable representation of the recorded test flow.
@@ -44,7 +48,7 @@ No. Chrome requires the user to explicitly enable extension access to Incognito 
 
 ## Does the SPY support iframe and Shadow DOM?
 
-The locator model includes context for complex DOM scenarios. Exact support can depend on the application structure and browser constraints.
+Yes, for iframes and open Shadow DOM. Exact support can depend on the application structure and browser constraints.
 
 ## What if no unique locator is found?
 

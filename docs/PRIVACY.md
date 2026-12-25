@@ -1,5 +1,7 @@
 # Privacy
 
+The full policy is published at https://aematosy.github.io/testflow-recorder-privacy/
+
 TestFlow Recorder is a QA automation tool that operates on web applications explicitly selected by the user.
 
 ## What the extension may process
@@ -30,6 +32,8 @@ These selectors can be adapted to the application under test.
 Before evidence screenshots are captured, TestFlow temporarily hides its own UI overlays so that the screenshot represents the application under test.
 
 ## Data usage
+
+All data stays on the user's device. Nothing is sent to the developer or to third parties, and network capture is optional and off by default.
 
 TestFlow Recorder is intended for software testing workflows.
 
