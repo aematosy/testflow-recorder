@@ -1,5 +1,5 @@
 # ============================================================
-# TestFlow Recorder - Distribution repository
+# TestFlow Recorder - Public documentation repository
 # Source code must NEVER be committed to this repository.
 # ============================================================
 
@@ -8,9 +8,6 @@ extension/
 
 # Internal tests
 tests/
-
-# Internal technical documentation
-docs/
 
 # Internal development/version notes
 SUPER_VERSION_*.md
@@ -23,6 +20,10 @@ SUPER_VERSION_*.md
 .env
 .env.*
 !.env.example
+
+# Extension packages
+*.crx
+*.zip
 
 # Source maps
 *.map
@@ -46,7 +47,8 @@ dist/
 
 # Local recordings / execution artifacts
 recording*.json
-testflow-flow-*.json
+testflow-json-*.json
+testflow-report-*
 screenshots/
 reports/
 
