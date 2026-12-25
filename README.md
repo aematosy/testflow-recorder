@@ -6,7 +6,7 @@
 
 It combines recording, Object Spy / Element Inspector, assertion design, locator analysis, evidence capture, flow reordering, isolated replay, and export-ready metadata for modern automation stacks.
 
-**Current version: 1.0.1** · Chrome Manifest V3 · English / Spanish
+**Current version: 1.0.1** · Chrome Manifest V3 · English / Spanish · **[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/fmnlmpakeoncicbmcnmnhbjdbfnmikhi)**
 
 **Developed by aematosy**
 
@@ -221,7 +221,9 @@ The JSON flow acts as a portable intermediate representation that can be consume
 
 ## Downloads
 
-The official installation channel is the **Chrome Web Store**. The link to the 1.0.1 listing will be added here once it is live.
+The official installation channel is the **Chrome Web Store**:
+
+**[Install TestFlow Recorder](https://chromewebstore.google.com/detail/fmnlmpakeoncicbmcnmnhbjdbfnmikhi)**
 
 GitHub is used for:
 

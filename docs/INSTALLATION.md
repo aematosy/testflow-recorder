@@ -2,9 +2,9 @@
 
 ## Chrome Web Store
 
-The recommended installation method is the official Chrome Web Store listing. The link to version 1.0.1 will be added here once the listing is live.
+The recommended installation method is the official Chrome Web Store listing.
 
-1. Open the TestFlow Recorder listing.
+1. Open the [TestFlow Recorder listing](https://chromewebstore.google.com/detail/fmnlmpakeoncicbmcnmnhbjdbfnmikhi).
 2. Select **Add to Chrome**.
 3. Confirm the requested permissions.
 4. Pin TestFlow Recorder to the toolbar.
